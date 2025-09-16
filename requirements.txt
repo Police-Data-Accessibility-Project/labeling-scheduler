@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+sqlalchemy
+py-cord
+python-dotenv
+pydantic
+pydantic-settings
